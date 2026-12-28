@@ -1,5 +1,7 @@
 <div align="center">
 
+![CI](https://github.com/Yata-Datacom/Traffic-Load-Tester---Gateway-Stress-Tool/actions/workflows/ci.yml/badge.svg)
+
 <img src="app_icon.ico" width="96" alt="Traffic Studio" />
 
 # Traffic Studio — Gateway Stress & Diagnostics
