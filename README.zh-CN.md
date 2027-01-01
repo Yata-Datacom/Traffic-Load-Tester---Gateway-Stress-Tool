@@ -1,3 +1,5 @@
+> ⚠️ **已归档 / Archived** — 本仓库能力已并入 [Perch](https://github.com/Yata-Datacom/Perch)：桌面版内置「流量测试」工作区（UDP/TCP/TCP-SYN/ICMP + TCP 接收端），web 控制台有 traffic test 与 `traffic_send`/`traffic_recv` 任务类型。本仓库不再维护，请改用 Perch。
+
 <div align="center">
 
 ![CI](https://github.com/Yata-Datacom/Traffic-Load-Tester---Gateway-Stress-Tool/actions/workflows/ci.yml/badge.svg)
