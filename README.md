@@ -1,3 +1,5 @@
+> ⚠️ **Archived / 已归档** — This repo’s capabilities are now built into [Perch](https://github.com/Yata-Datacom/Perch): the desktop app ships a Traffic Test workspace (UDP/TCP/TCP-SYN/ICMP + TCP receiver) and the web console has traffic test plus `traffic_send`/`traffic_recv` task kinds. No longer maintained — please use Perch.
+
 <div align="center">
 
 ![CI](https://github.com/Yata-Datacom/Traffic-Load-Tester---Gateway-Stress-Tool/actions/workflows/ci.yml/badge.svg)
